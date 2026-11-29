@@ -27,10 +27,10 @@ fun RenderContext.iconLink(
             description?.let {
                 span("text-xs") {
                     +it
-                    hint?.let {
-                        title(it)
-                    }
                 }
+            }
+            hint?.let {
+                title(it)
             }
         }
 

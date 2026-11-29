@@ -17,7 +17,7 @@ allprojects {
 
 subprojects {
     group = "de.haukesomm.sokoban"
-    version = "0.3.0-SNAPSHOT"
+    version = "DEVELOPMENT-SNAPSHOT"
 
     tasks.withType<KotlinCompile> {
         compilerOptions {

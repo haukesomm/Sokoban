@@ -151,9 +151,9 @@ private fun RenderContext.about() {
     div("flex flex-col gap-3") {
         iconLink(
             CustomIcons.github,
-            text = "Sokoban",
-            description = VersionInfo.sokobanVersion,
-            hint = with(VersionInfo) { "Version $sokobanVersion, built on $sokobanBuildTime" },
+            text = "GitHub",
+            description = "haukesomm/sokoban",
+            hint = with(VersionInfo) { "Built on $sokobanBuildTime" },
             href = "https://github.com/haukesomm/sokoban"
         )
         iconLink(
@@ -162,8 +162,8 @@ private fun RenderContext.about() {
             description = VersionInfo.fritz2Version,
             href = "https://fritz2.dev"
         )
-        div("pt-3 border-t border-background-accent text-xs font-sans") {
-            +"Made with ♡ in Hamburg, Germany"
+        div("ml-8 pt-3 border-t border-background-accent text-xs font-sans") {
+            +"Hand-crafted with ♡"
         }
     }
 }

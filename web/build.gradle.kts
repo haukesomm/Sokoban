@@ -55,7 +55,6 @@ tasks.named<ProcessResources>("jsProcessResources") {
 
     filesMatching("index.html") {
         expand(
-            "sokobanVersion" to version,
             "sokobanBuildTime" to ZonedDateTime
                 .now(ZoneId.of("Europe/Berlin"))
                 .format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss z")),
@@ -74,7 +73,7 @@ dependencies {
 }
 
 project.tasks.withType(KotlinCompilationTask::class.java).configureEach {
-    if(name != "kspCommonMainKotlinMetadata") {
+    if (name != "kspCommonMainKotlinMetadata") {
         dependsOn("kspCommonMainKotlinMetadata")
     }
 }

@@ -4,10 +4,6 @@ import kotlinx.browser.document
 
 object VersionInfo {
 
-    val sokobanVersion: String by lazy {
-        document.asDynamic().sokobanVersion.toString()
-    }
-
     val sokobanBuildTime: String by lazy {
         document.asDynamic().sokobanBuildTime.toString()
     }
