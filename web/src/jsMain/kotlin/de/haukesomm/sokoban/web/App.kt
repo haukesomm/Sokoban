@@ -162,12 +162,6 @@ private fun RenderContext.about() {
             description = VersionInfo.fritz2Version,
             href = "https://fritz2.dev"
         )
-        iconLink(
-            HeroIcons.globe,
-            text = "Visit my website",
-            description = "https://haukesomm.de",
-            href = "https://haukesomm.de"
-        )
         div("pt-3 border-t border-background-accent text-xs font-sans") {
             +"Made with ♡ in Hamburg, Germany"
         }
